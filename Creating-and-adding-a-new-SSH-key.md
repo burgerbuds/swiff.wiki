@@ -1,5 +1,4 @@
 For the Database task in Swiff, a PEM format SSH key is required.
-Read about [macOs now generates ssh keys in a different format](https://serverfault.com/questions/939909/ssh-keygen-does-not-create-rsa-private-key).
 
 You can create a new SSH key that works with Swiff by:
 
