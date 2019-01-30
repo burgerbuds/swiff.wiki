@@ -12,4 +12,4 @@ You can create a new SSH key that works with Swiff by:
 3. Then specify the custom SSH key path in your project .env file with:<br>
 `SWIFF_CUSTOM_KEY="/Users/[your-user]/.ssh/[new-key-filename]"`
 
-4. And you're done - run `swiff --database` to download the database from the remote server
+4. Run `swiff --database` to download the database from the remote server
