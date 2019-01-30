@@ -1,4 +1,4 @@
-For the Database task in Swiff, a PEM format SSH key is required.
+For the 💫 Database & 🎩 Composer tasks in Swiff, a PEM format SSH key is required.
 
 You can create a new SSH key that works with Swiff by:
 
